@@ -1,0 +1,95 @@
+
+/* ================================= */
+/* NOVO: ESTILO DO MENU PRINCIPAL */
+/* ================================= */
+/* Configuração geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Fundo da página */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #202e46);
+    color: #f8fafc;
+}
+/* Caixa principal */
+.menu-container {
+    width: 90%;
+    max-width: 430px;
+    padding: 40px 30px;
+    text-align: center;
+    background: #1e293b;
+    border: 2px solid #334155;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+/* Título */
+.menu-container h1 {
+    margin-bottom: 12px;
+    color: #cbd5e1;
+    font-size: 30px;
+}
+/* Subtítulo */
+.subtitulo {
+    margin-bottom: 30px;
+    color: #94a3b8;
+    font-size: 15px;
+}
+/* Organização dos botões */
+.menu-opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+/* Botões e link do menu */
+.botao-menu {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+/* Efeito ao passar o mouse */
+.botao-menu:hover {
+    background: #1d4ed8;
+    transform: scale(1.03);
+}
+/* Ajuste para telas pequenas */
+@media (max-width: 480px) {
+    .menu-container {
+        padding: 30px 20px;
+    }
+    .menu-container h1 {
+        font-size: 25px;
+    }
+}
+/* ================================= */
+/* NOVO: TEMA CLARO */
+/* ================================= */
+body.tema-claro {
+    background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
+    color: #1e293b;
+}
+body.tema-claro .menu-container {
+    background: #ffffff;
+    border-color: #cbd5e1;
+}
+body.tema-claro .menu-container h1 {
+    color: #1e293b;
+}
+body.tema-claro .subtitulo {
+    color: #64748b;
+}

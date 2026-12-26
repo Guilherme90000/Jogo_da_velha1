@@ -1,0 +1,23 @@
+# Arquivos do Windows
+Thumbs.db
+Desktop.ini
+
+# Arquivos do VS Code
+.vscode/
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+
+
+# Arquivos de ambiente com senhas
+.env
+.env.*
+*.config.php
+
+# Arquivos internos gerados pelo VS Code
+.github/modernize/.runtime/
+
+# Arquivo que não quero  publicar
+.Falta.txt

@@ -1,0 +1,29 @@
+O QUE FALTA PARA DEIXA O PROJETO MAIS PROFINAL
+
+1- Melhorar o visual
+
+- Animações ao marcar X e O. ok
+- Efeito visual para a combinação vencedor(a).ok
+- Cores e bordas mais modernas.ok
+
+2- Placar
+
+- Contar vitórias do X.ok
+- Contar vitórias do O.ok
+- Contar empates.ok
+
+3- Personalização
+
+- Escolher o nome dos jogadores.
+- Alternar entre tema claro e escuro.
+- menu
+
+4- escolha de dificudade 
+-facil
+-medio
+-dificil
+-extremo
+
+5- elabora conqiusta no (maxio 10)
+-
+
